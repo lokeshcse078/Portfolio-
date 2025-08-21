@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+
+  <!-- Navbar -->
+  <header class="bg-white shadow fixed w-full top-0 z-50">
+    <div class="container mx-auto flex justify-between items-center p-4">
+      <h1 class="text-xl font-bold">MyPortfolio</h1>
+      <nav>
+        <ul class="flex space-x-6">
+          <li><a href="#about" class="hover:text-blue-600">About</a></li>
+          <li><a href="#skills" class="hover:text-blue-600">Skills</a></li>
+          <li><a href="#projects" class="hover:text-blue-600">Projects</a></li>
+          <li><a href="#contact" class="hover:text-blue-600">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="h-screen flex flex-col justify-center items-center bg-gradient-to-r from-blue-500 to-indigo-600 text-white">
+    <h2 class="text-4xl font-bold mb-4">Hi, I'm [Your Name]</h2>
+    <p class="text-lg mb-6">Aspiring Software Engineer | Data Enthusiast | Developer</p>
+    <a href="#projects" class="bg-white text-blue-600 px-6 py-2 rounded-full font-semibold hover:bg-gray-200">View My Work</a>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="container mx-auto py-20 px-6">
+    <h3 class="text-3xl font-bold mb-6 text-center">About Me</h3>
+    <p class="text-center max-w-2xl mx-auto text-gray-600">
+      I'm a passionate developer with interests in software engineering, AI/ML, and full-stack development. 
+      I enjoy building projects that solve real-world problems and give me hands-on experience with modern technologies.
+    </p>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="bg-gray-100 py-20">
+    <div class="container mx-auto px-6">
+      <h3 class="text-3xl font-bold mb-10 text-center">Skills</h3>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+        <div class="p-4 bg-white rounded-lg shadow">Python</div>
+        <div class="p-4 bg-white rounded-lg shadow">JavaScript</div>
+        <div class="p-4 bg-white rounded-lg shadow">Node.js</div>
+        <div class="p-4 bg-white rounded-lg shadow">Firebase</div>
+        <div class="p-4 bg-white rounded-lg shadow">Streamlit</div>
+        <div class="p-4 bg-white rounded-lg shadow">Kotlin</div>
+        <div class="p-4 bg-white rounded-lg shadow">SQL</div>
+        <div class="p-4 bg-white rounded-lg shadow">Machine Learning</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="container mx-auto py-20 px-6">
+    <h3 class="text-3xl font-bold mb-10 text-center">Projects</h3>
+    <div class="grid md:grid-cols-2 gap-10">
+      <div class="bg-white rounded-lg shadow p-6">
+        <h4 class="text-xl font-semibold mb-2">Project 1</h4>
+        <p class="text-gray-600">Description of your project goes here. Mention tools, tech stack, and outcomes.</p>
+      </div>
+      <div class="bg-white rounded-lg shadow p-6">
+        <h4 class="text-xl font-semibold mb-2">Project 2</h4>
+        <p class="text-gray-600">Description of your project goes here. Mention tools, tech stack, and outcomes.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="bg-gray-100 py-20">
+    <div class="container mx-auto px-6 text-center">
+      <h3 class="text-3xl font-bold mb-6">Contact Me</h3>
+      <p class="mb-6 text-gray-600">Feel free to reach out for collaborations or just a friendly hello!</p>
+      <a href="mailto:youremail@example.com" class="bg-blue-600 text-white px-6 py-3 rounded-full hover:bg-blue-700">Email Me</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-white text-center py-6 shadow-inner">
+    <p>&copy; 2025 [Your Name]. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
